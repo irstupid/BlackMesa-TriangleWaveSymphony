@@ -23,11 +23,10 @@ thats not a complete set, and I will add possibly better schematics later
 ## PCB
 This design does feature a PCB for the ROM chips. it is just a 4x16 diode matrix to map every 16 notes to an output, with 2 used per voice.
 
+<img width="759" height="395" alt="image" src="https://github.com/user-attachments/assets/cd0680c4-d12a-4a2b-a608-3caf4feefe20" />
+
 <img width="198" height="766" alt="TWSRomBoard" src="https://github.com/user-attachments/assets/23e43163-e98a-4147-80cb-e7446ae5b762" />
 
 
 ## Finished Desighn
-I will update this section once I have soldered the whole things
-
-## BOM
-I am not requesting funding for this project, so there is no BOM
+I will update this section once I have soldered the whole thing
